@@ -1,0 +1,1 @@
+Milestones are the essential way to achiev technologies in SE Hard Life.
