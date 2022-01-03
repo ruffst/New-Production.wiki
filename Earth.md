@@ -1,0 +1,1 @@
+Earth Iron Nickel Silicon Copper Cobalt
